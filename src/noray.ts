@@ -34,11 +34,17 @@ export class Noray extends EventEmitter {
 
     this.log.info("Starting Noray");
 
-    this._reactor = new BunSocketReactor().onError(
-      (command, exchange, error) => {
+    this._reactor = new BunSocketReactor()
+      .onError((command, exchange, error) => {
         exchange.failOrSend({ name: command.name, text: "" + error });
-      },
-    );
+      })
+      .onIngestError((error, input) => {
+        // Input noray can't parse ( a line too long, or a port scanner's probe )
+        this.log.debug(
+          { error, bytes: input.length },
+          "Rejected malformed input",
+        );
+      });
 
     // Import modules for hooks
     for (const m of modules) {
@@ -72,6 +78,7 @@ export class Noray extends EventEmitter {
         },
 
         close: (socket) => {
+          this._reactor.detach(socket);
           NorayEvents.emit("connection-close", socket);
         },
       },
