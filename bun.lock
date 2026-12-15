@@ -5,8 +5,8 @@
     "": {
       "name": "@foxssake/noray",
       "dependencies": {
-        "@foxssake/trimsock-bun": "^0.19.0",
-        "@foxssake/trimsock-js": "^0.19.0",
+        "@foxssake/trimsock-bun": "^0.19.1",
+        "@foxssake/trimsock-js": "^0.19.1",
         "nanoid": "^4.0.1",
         "pino": "^8.11.0",
         "prom-client": "^14.2.0",
@@ -43,9 +43,9 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.2", "", { "dependencies": { "@eslint/core": "1.2.1", "levn": "0.4.1" } }, "sha512-+CNAzxglkrpNf/kKywqQfk74QjtceuOE7Qm+AF8miRvPF/wmmK5+OJOgVh3AVTT3RP2mH3+FOaxlE5v72owk0A=="],
 
-    "@foxssake/trimsock-bun": ["@foxssake/trimsock-bun@0.19.0", "", { "dependencies": { "@foxssake/trimsock-js": "*" }, "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-n0E2CkM8c2yVAmFk+xtHofDz6hPSd8BqsAecJcPei3q3QuAairuoCvYS3KzPlX1hR8uJzSzb/BVNAvqjWpC0/Q=="],
+    "@foxssake/trimsock-bun": ["@foxssake/trimsock-bun@0.19.1", "", { "dependencies": { "@foxssake/trimsock-js": "*" }, "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-5bNX9LIlHL3mp2aOXe7Jl5VFO5FFmi1d6wZ/gOe3TnIakfbBb/c0g8WQo3RYW1EYfYfht4kEfaC9Z/7QBj3lQw=="],
 
-    "@foxssake/trimsock-js": ["@foxssake/trimsock-js@0.19.0", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-B99j3dsb68laOGztb9SbygoCF9pASl3hXZI4GGSFeEzz6NQiU8xgDjYmVXHLQDx9lA3x2DrmF/3UTFG2Gu4/VQ=="],
+    "@foxssake/trimsock-js": ["@foxssake/trimsock-js@0.19.1", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-7fdGve0NRwCupWOAeuJu7c9IUWLyKj7XzQWZy7+BfSO76LdpibFFWU/juF47SOncxL31CWgHsn9sy8LbLZ5bAw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 

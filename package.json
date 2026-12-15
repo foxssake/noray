@@ -1,6 +1,6 @@
 {
 	"name": "@foxssake/noray",
-	"version": "1.5.6",
+	"version": "1.5.7",
 	"description": "Network connection orchestrator",
 	"main": "src/noray.ts",
 	"type": "module",
@@ -42,8 +42,8 @@
 		"utap": "^0.2.0"
 	},
 	"dependencies": {
-		"@foxssake/trimsock-bun": "^0.19.0",
-		"@foxssake/trimsock-js": "^0.19.0",
+		"@foxssake/trimsock-bun": "^0.19.1",
+		"@foxssake/trimsock-js": "^0.19.1",
 		"nanoid": "^4.0.1",
 		"pino": "^8.11.0",
 		"prom-client": "^14.2.0"
